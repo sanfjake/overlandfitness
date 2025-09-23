@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Overland Fitness | Rupert, ID</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-stone-100 text-stone-800">
+
+    <!-- Header & Navigation -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-3 flex justify-between items-center">
+            <a href="#" onclick="showPage('home'); return false;" class="flex items-center space-x-3">
+                <!-- New Logo -->
+                <img src="Overland Logo.jpg" alt="Overland Fitness Logo" class="w-14 h-14 rounded-full">
+                <span class="font-bold text-xl text-stone-800 hidden sm:block">Overland Fitness</span>
+            </a>
+            <!-- Desktop Nav -->
+            <div class="hidden md:flex items-center space-x-6 text-stone-700">
+                <a href="#" id="nav-home" class="nav-link active" onclick="showPage('home', this); return false;">Home</a>
+                <a href="#" id="nav-about" class="nav-link" onclick="showPage('about', this); return false;">About</a>
+                <a href="#" id="nav-location" class="nav-link" onclick="showPage('location', this); return false;">Location</a>
+                <a href="#" id="nav-contact" class="nav-link" onclick="showPage('contact', this); return false;">Contact</a>
+            </div>
+            <!-- Mobile Menu Button -->
+            <button id="mobile-menu-button" class="md:hidden text-stone-800">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </nav>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden px-6 pt-2 pb-4 space-y-2 bg-white">
+            <a href="#" class="nav-link block" onclick="showPage('home', this); closeMenu(); return false;">Home</a>
+            <a href="#" class="nav-link block" onclick="showPage('about', this); closeMenu(); return false;">About</a>
+            <a href="#" class="nav-link block" onclick="showPage('location', this); closeMenu(); return false;">Location</a>
+            <a href="#" class="nav-link block" onclick="showPage('contact', this); closeMenu(); return false;">Contact</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Home Page -->
+        <div id="home" class="page-content active">
+            <!-- Hero Section -->
+            <section class="bg-white">
+                <div class="container mx-auto px-6 py-20 md:py-32 text-center">
+                    <h1 class="text-4xl md:text-6xl font-bold text-stone-900">Forge Your Path to Strength</h1>
+                    <p class="mt-4 text-lg md:text-xl text-stone-600 max-w-3xl mx-auto">More than a gym. We are a community dedicated to building resilient bodies and minds.</p>
+                    <a href="#" onclick="showPage('contact', this); return false;" class="mt-8 inline-block bg-orange-800 text-white font-bold text-lg py-3 px-8 rounded-lg hover:bg-orange-900 transition-colors shadow-lg">Join Today</a>
+                </div>
+            </section>
+            
+            <!-- Services Section -->
+            <section class="container mx-auto px-6 py-16">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl font-bold text-stone-900">What We Offer</h2>
+                    <p class="mt-2 text-stone-600">Training for every goal and fitness level.</p>
+                </div>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="bg-white p-8 rounded-lg shadow-lg text-center">
+                        <h3 class="text-xl font-bold text-orange-800">Personal Training</h3>
+                        <p class="mt-2 text-stone-600">One-on-one coaching to create a personalized roadmap for your fitness success.</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-lg shadow-lg text-center">
+                        <h3 class="text-xl font-bold text-orange-800">Group Fitness Classes</h3>
+                        <p class="mt-2 text-stone-600">High-energy classes designed to motivate, challenge, and build camaraderie.</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-lg shadow-lg text-center">
+                        <h3 class="text-xl font-bold text-orange-800">Nutritional Guidance</h3>
+                        <p class="mt-2 text-stone-600">Expert advice to fuel your body correctly, optimize performance, and reach your goals faster.</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- About Page -->
+        <div id="about" class="page-content">
+            <section class="container mx-auto px-6 py-16">
+                <div class="text-center mb-12">
+                    <h1 class="text-3xl md:text-4xl font-bold text-stone-900">Our Philosophy</h1>
+                    <p class="mt-2 text-lg text-stone-600">Strength for life's adventures.</p>
+                </div>
+                <div class="bg-white p-8 md:p-12 rounded-lg shadow-lg max-w-4xl mx-auto">
+                     <p class="text-stone-700 leading-relaxed">At Overland Fitness, we believe that fitness is the foundation for a fulfilling life. Our approach is built on functional strength, resilience, and community. We're not just here to help you lift heavy things; we're here to prepare you for any challenge life throws your way, whether it's climbing a mountain or just keeping up with your kids.</p>
+                     <p class="mt-4 text-stone-700 leading-relaxed">Our facility in Rupert provides the best equipment and expert coaching in a supportive environment where everyone, from beginners to seasoned athletes, feels welcome. We are committed to helping you discover your potential and build a stronger, healthier version of yourself.</p>
+                </div>
+            </section>
+        </div>
+
+        <!-- Location Page -->
+        <div id="location" class="page-content">
+            <section class="container mx-auto px-6 py-16">
+                <h1 class="text-3xl font-bold text-center text-stone-900 mb-10">Find Us in Rupert, ID</h1>
+                <div class="grid md:grid-cols-2 gap-12 bg-white p-8 rounded-lg shadow-lg">
+                    <div>
+                        <h2 class="text-2xl font-bold text-orange-800 mb-4">Overland Fitness HQ</h2>
+                        <p class="text-stone-700 mb-2"><strong class="font-semibold">Address:</strong> 518 Oneida Ave, Rupert, ID 83350</p>
+                        <p class="text-stone-700 mb-4"><strong class="font-semibold">Phone:</strong> (208) 431-9514</p>
+                        <h3 class="text-xl font-bold text-orange-800 mt-6 mb-2">Hours</h3>
+                        <p class="text-stone-700">Mon - Fri: 5:00 AM - 10:00 PM</p>
+                        <p class="text-stone-700">Sat: 7:00 AM - 8:00 PM</p>
+                    </div>
+                    <div>
+                        <iframe class="w-full h-64 md:h-full rounded-lg" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2900.089844421443!2d-113.6775618238711!3d42.61748057116515!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x54ac98105749766b%3A0x7a5b0f805a96874!2s518%20Oneida%20St%2C%20Rupert%2C%20ID%2083350!5e0!3m2!1sen!2sus!4v1727044439418!5m2!1sen!2sus" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- Contact Page -->
+        <div id="contact" class="page-content">
+            <section class="container mx-auto px-6 py-16">
+                <div class="text-center mb-12">
+                    <h1 class="text-3xl md:text-4xl font-bold text-stone-900">Contact Us</h1>
+                    <p class="mt-2 text-lg text-stone-600">Let's start your fitness journey. Reach out today.</p>
+                </div>
+                <div class="bg-white p-8 md:p-12 rounded-lg shadow-lg max-w-2xl mx-auto">
+                    <form id="contact-form">
+                        <div class="mb-4">
+                            <label for="name" class="block text-stone-700 font-semibold mb-2">Full Name</label>
+                            <input type="text" id="name" name="name" class="w-full px-3 py-2 border bg-stone-50 border-stone-300 text-stone-800 rounded-lg focus:outline-none focus:ring-2 focus:ring-orange-800" required>
+                        </div>
+                        <div class="mb-4">
+                            <label for="email" class="block text-stone-700 font-semibold mb-2">Email Address</label>
+                            <input type="email" id="email" name="email" class="w-full px-3 py-2 border bg-stone-50 border-stone-300 text-stone-800 rounded-lg focus:outline-none focus:ring-2 focus:ring-orange-800" required>
+                        </div>
+                        <div class="mb-4">
+                            <label for="phone" class="block text-stone-700 font-semibold mb-2">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" class="w-full px-3 py-2 border bg-stone-50 border-stone-300 text-stone-800 rounded-lg focus:outline-none focus:ring-2 focus:ring-orange-800">
+                        </div>
+                        <div class="mb-6">
+                            <label for="inquiry" class="block text-stone-700 font-semibold mb-2">Message</label>
+                            <textarea id="inquiry" name="inquiry" rows="5" class="w-full px-3 py-2 border bg-stone-50 border-stone-300 text-stone-800 rounded-lg focus:outline-none focus:ring-2 focus:ring-orange-800" required></textarea>
+                        </div>
+                        <div class="text-center">
+                            <button type="submit" class="bg-orange-800 text-white font-bold text-lg py-3 px-8 rounded-lg hover:bg-orange-900 transition-colors shadow-lg">Send Inquiry</button>
+                        </div>
+                    </form>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-emerald-900 text-stone-200">
+        <div class="container mx-auto px-6 py-8">
+            <div class="grid md:grid-cols-3 gap-8 text-center md:text-left">
+                <div>
+                    <h3 class="font-bold text-white text-lg mb-3">Overland Fitness</h3>
+                    <p class="text-sm">&copy; 2025 Overland Fitness. All Rights Reserved.</p>
+                </div>
+                <div>
+                    <h3 class="font-bold text-white text-lg mb-3">Quick Links</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" onclick="showPage('home'); return false;" class="hover:text-white">Home</a></li>
+                        <li><a href="#" onclick="showPage('about'); return false;" class="hover:text-white">About Us</a></li>
+                        <li><a href="#" onclick="showPage('location'); return false;" class="hover:text-white">Location</a></li>
+                        <li><a href="#" onclick="showPage('contact'); return false;" class="hover:text-white">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-bold text-white text-lg mb-3">Contact Us</h3>
+                     <ul class="space-y-2">
+                        <li><a href="#" onclick="showPage('location'); return false;" class="hover:text-white">518 Oneida Ave, Rupert, ID</a></li>
+                        <li><a href="tel:208-431-9514" class="hover:text-white">(208) 431-9514</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
