@@ -113,3 +113,57 @@ footer{background:var(--deep);color:#fff;padding-block:1.4rem}
  .visit .photo{order:2}.steps li{grid-template-columns:2.2rem 1fr;gap:.6rem}.n{height:2.2rem}
 }
 @media(max-width:370px){.navigation{width:100%;justify-content:start}.gallery{grid-template-columns:1fr}.gallery .photo{aspect-ratio:1.8}}
+
+/* Maps and directions */
+.home-map {
+  padding: clamp(2rem, 4.5vw, 4.5rem) 0;
+  border-top: 1px solid var(--line);
+  background: #e7ecdf;
+}
+.local-map-grid, .detail-grid {
+  display: grid;
+  grid-template-columns: minmax(0, .95fr) minmax(0, 1.05fr);
+  gap: clamp(1.4rem, 4.5vw, 4.5rem);
+  align-items: center;
+}
+.gym-map {
+  display: block;
+  width: 100%;
+  height: clamp(19rem, 32vw, 28rem);
+  background: #e6eadf;
+  border: 1px solid var(--line);
+  border-radius: .3rem;
+}
+.map-copy > p, .map-copy address, .arrival-hours { margin-top: 1rem; }
+.map-copy address { font-style: normal; }
+.map-copy h2, .local-detail h2 { font-size: clamp(2.2rem, 4.5vw, 3.8rem); }
+.town-links { display: flex; flex-wrap: wrap; gap: .55rem; margin-top: 1.25rem; }
+.town-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  padding: .45rem .85rem;
+  background: #fff;
+  color: var(--forest);
+  border: 1px solid #8f9f8f;
+  border-radius: .24rem;
+  font-weight: 650;
+  text-decoration: none;
+}
+.town-links a:hover, .town-links [aria-current] { background: var(--forest); color: white; }
+.crumb { display: flex; gap: .5rem; color: #e3ecdf; }
+.city-hero .city-intro { max-width: 60ch; font-size: 1.1rem; color: #e3ecdf; }
+.city-hero .actions { font-weight: 650; }
+.arrival-hours dt { font-weight: 700; margin-top: .5rem; }
+.route-list { margin-top: 1.2rem; border-top: 1px solid var(--line); }
+.route-card { padding: .85rem 0; border-bottom: 1px solid var(--line); }
+.route-card h3 { font-size: 1.55rem; }
+.route-card a { display: inline-block; margin-top: .3rem; font-weight: 650; }
+.local-detail { background: white; border-block: 1px solid var(--line); padding: clamp(2rem, 4.5vw, 4rem) 0; }
+.detail-grid { align-items: start; }
+.detail-grid p { margin-top: .8rem; }
+.local-further { padding-block: .5rem 1.8rem; }
+@media (max-width: 720px) {
+  .local-map-grid, .detail-grid { grid-template-columns: 1fr; }
+  .gym-map { height: 19rem; }
+}
