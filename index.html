@@ -1,178 +1,38 @@
-<!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<!doctype html>
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Overland Fitness | Rupert, ID</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#153c32">
+<title>24-hour gym in Rupert, Idaho | Overland Fitness</title>
+<meta name="description" content="Explore membership options, find the Rupert gym, and get step-by-step signup help in English or Spanish.">
+<link rel="stylesheet" href="./styles.css">
+<link rel="icon" type="image/webp" href="./assets/overland-logo.webp">
+
 </head>
-<body class="bg-stone-100 text-stone-800">
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="header"><div class="bar wrap">
+<a class="brand" href="./index.html" aria-label="Overland Fitness · Home"><span class="logo-box"><img src="./assets/overland-logo.webp" width="1500" height="1500" alt=""></span><span class="name">Overland<br>Fitness</span></a>
+<nav class="navigation" aria-label="Main navigation"><a class="home-plans" href="./index.html#memberships">Memberships</a><a class="home-visit" href="./index.html#visit">Visit</a><a href="https://overlandfitness.gymmasteronline.com/portal/login">Member login</a><a class="button small" href="./signup/index.html">How to join</a></nav></div></header>
 
-    <!-- Header & Navigation -->
-    <header class="bg-white shadow-md sticky top-0 z-50">
-        <nav class="container mx-auto px-6 py-3 flex justify-between items-center">
-            <a href="#" onclick="showPage('home'); return false;" class="flex items-center space-x-3">
-                <!-- New Logo -->
-                <img src="Overland Logo.jpg" alt="Overland Fitness Logo" class="w-14 h-14 rounded-full">
-                <span class="font-bold text-xl text-stone-800 hidden sm:block">Overland Fitness</span>
-            </a>
-            <!-- Desktop Nav -->
-            <div class="hidden md:flex items-center space-x-6 text-stone-700">
-                <a href="#" id="nav-home" class="nav-link active" onclick="showPage('home', this); return false;">Home</a>
-                <a href="#" id="nav-about" class="nav-link" onclick="showPage('about', this); return false;">About</a>
-                <a href="#" id="nav-location" class="nav-link" onclick="showPage('location', this); return false;">Location</a>
-                <a href="#" id="nav-contact" class="nav-link" onclick="showPage('contact', this); return false;">Contact</a>
-            </div>
-            <!-- Mobile Menu Button -->
-            <button id="mobile-menu-button" class="md:hidden text-stone-800">
-                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
-            </button>
-        </nav>
-        <!-- Mobile Menu -->
-        <div id="mobile-menu" class="hidden md:hidden px-6 pt-2 pb-4 space-y-2 bg-white">
-            <a href="#" class="nav-link block" onclick="showPage('home', this); closeMenu(); return false;">Home</a>
-            <a href="#" class="nav-link block" onclick="showPage('about', this); closeMenu(); return false;">About</a>
-            <a href="#" class="nav-link block" onclick="showPage('location', this); closeMenu(); return false;">Location</a>
-            <a href="#" class="nav-link block" onclick="showPage('contact', this); closeMenu(); return false;">Contact</a>
-        </div>
-    </header>
-
-    <main>
-        <!-- Home Page -->
-        <div id="home" class="page-content active">
-            <!-- Hero Section -->
-            <section class="bg-white">
-                <div class="container mx-auto px-6 py-20 md:py-32 text-center">
-                    <h1 class="text-4xl md:text-6xl font-bold text-stone-900">Forge Your Path to Strength</h1>
-                    <p class="mt-4 text-lg md:text-xl text-stone-600 max-w-3xl mx-auto">More than a gym. We are a community dedicated to building resilient bodies and minds.</p>
-                    <a href="#" onclick="showPage('contact', this); return false;" class="mt-8 inline-block bg-orange-800 text-white font-bold text-lg py-3 px-8 rounded-lg hover:bg-orange-900 transition-colors shadow-lg">Join Today</a>
-                </div>
-            </section>
-            
-            <!-- Services Section -->
-            <section class="container mx-auto px-6 py-16">
-                <div class="text-center mb-12">
-                    <h2 class="text-3xl font-bold text-stone-900">What We Offer</h2>
-                    <p class="mt-2 text-stone-600">Training for every goal and fitness level.</p>
-                </div>
-                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-                    <div class="bg-white p-8 rounded-lg shadow-lg text-center">
-                        <h3 class="text-xl font-bold text-orange-800">Personal Training</h3>
-                        <p class="mt-2 text-stone-600">One-on-one coaching to create a personalized roadmap for your fitness success.</p>
-                    </div>
-                    <div class="bg-white p-8 rounded-lg shadow-lg text-center">
-                        <h3 class="text-xl font-bold text-orange-800">Group Fitness Classes</h3>
-                        <p class="mt-2 text-stone-600">High-energy classes designed to motivate, challenge, and build camaraderie.</p>
-                    </div>
-                    <div class="bg-white p-8 rounded-lg shadow-lg text-center">
-                        <h3 class="text-xl font-bold text-orange-800">Nutritional Guidance</h3>
-                        <p class="mt-2 text-stone-600">Expert advice to fuel your body correctly, optimize performance, and reach your goals faster.</p>
-                    </div>
-                </div>
-            </section>
-        </div>
-
-        <!-- About Page -->
-        <div id="about" class="page-content">
-            <section class="container mx-auto px-6 py-16">
-                <div class="text-center mb-12">
-                    <h1 class="text-3xl md:text-4xl font-bold text-stone-900">Our Philosophy</h1>
-                    <p class="mt-2 text-lg text-stone-600">Strength for life's adventures.</p>
-                </div>
-                <div class="bg-white p-8 md:p-12 rounded-lg shadow-lg max-w-4xl mx-auto">
-                     <p class="text-stone-700 leading-relaxed">At Overland Fitness, we believe that fitness is the foundation for a fulfilling life. Our approach is built on functional strength, resilience, and community. We're not just here to help you lift heavy things; we're here to prepare you for any challenge life throws your way, whether it's climbing a mountain or just keeping up with your kids.</p>
-                     <p class="mt-4 text-stone-700 leading-relaxed">Our facility in Rupert provides the best equipment and expert coaching in a supportive environment where everyone, from beginners to seasoned athletes, feels welcome. We are committed to helping you discover your potential and build a stronger, healthier version of yourself.</p>
-                </div>
-            </section>
-        </div>
-
-        <!-- Location Page -->
-        <div id="location" class="page-content">
-            <section class="container mx-auto px-6 py-16">
-                <h1 class="text-3xl font-bold text-center text-stone-900 mb-10">Find Us in Rupert, ID</h1>
-                <div class="grid md:grid-cols-2 gap-12 bg-white p-8 rounded-lg shadow-lg">
-                    <div>
-                        <h2 class="text-2xl font-bold text-orange-800 mb-4">Overland Fitness HQ</h2>
-                        <p class="text-stone-700 mb-2"><strong class="font-semibold">Address:</strong> 518 Oneida Ave, Rupert, ID 83350</p>
-                        <p class="text-stone-700 mb-4"><strong class="font-semibold">Phone:</strong> (208) 431-9514</p>
-                        <h3 class="text-xl font-bold text-orange-800 mt-6 mb-2">Hours</h3>
-                        <p class="text-stone-700">Mon - Fri: 5:00 AM - 10:00 PM</p>
-                        <p class="text-stone-700">Sat: 7:00 AM - 8:00 PM</p>
-                    </div>
-                    <div>
-                        <iframe class="w-full h-64 md:h-full rounded-lg" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2900.089844421443!2d-113.6775618238711!3d42.61748057116515!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x54ac98105749766b%3A0x7a5b0f805a96874!2s518%20Oneida%20St%2C%20Rupert%2C%20ID%2083350!5e0!3m2!1sen!2sus!4v1727044439418!5m2!1sen!2sus" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-                    </div>
-                </div>
-            </section>
-        </div>
-
-        <!-- Contact Page -->
-        <div id="contact" class="page-content">
-            <section class="container mx-auto px-6 py-16">
-                <div class="text-center mb-12">
-                    <h1 class="text-3xl md:text-4xl font-bold text-stone-900">Contact Us</h1>
-                    <p class="mt-2 text-lg text-stone-600">Let's start your fitness journey. Reach out today.</p>
-                </div>
-                <div class="bg-white p-8 md:p-12 rounded-lg shadow-lg max-w-2xl mx-auto">
-                    <form id="contact-form">
-                        <div class="mb-4">
-                            <label for="name" class="block text-stone-700 font-semibold mb-2">Full Name</label>
-                            <input type="text" id="name" name="name" class="w-full px-3 py-2 border bg-stone-50 border-stone-300 text-stone-800 rounded-lg focus:outline-none focus:ring-2 focus:ring-orange-800" required>
-                        </div>
-                        <div class="mb-4">
-                            <label for="email" class="block text-stone-700 font-semibold mb-2">Email Address</label>
-                            <input type="email" id="email" name="email" class="w-full px-3 py-2 border bg-stone-50 border-stone-300 text-stone-800 rounded-lg focus:outline-none focus:ring-2 focus:ring-orange-800" required>
-                        </div>
-                        <div class="mb-4">
-                            <label for="phone" class="block text-stone-700 font-semibold mb-2">Phone Number</label>
-                            <input type="tel" id="phone" name="phone" class="w-full px-3 py-2 border bg-stone-50 border-stone-300 text-stone-800 rounded-lg focus:outline-none focus:ring-2 focus:ring-orange-800">
-                        </div>
-                        <div class="mb-6">
-                            <label for="inquiry" class="block text-stone-700 font-semibold mb-2">Message</label>
-                            <textarea id="inquiry" name="inquiry" rows="5" class="w-full px-3 py-2 border bg-stone-50 border-stone-300 text-stone-800 rounded-lg focus:outline-none focus:ring-2 focus:ring-orange-800" required></textarea>
-                        </div>
-                        <div class="text-center">
-                            <button type="submit" class="bg-orange-800 text-white font-bold text-lg py-3 px-8 rounded-lg hover:bg-orange-900 transition-colors shadow-lg">Send Inquiry</button>
-                        </div>
-                    </form>
-                </div>
-            </section>
-        </div>
-    </main>
-
-    <!-- Footer -->
-    <footer class="bg-emerald-900 text-stone-200">
-        <div class="container mx-auto px-6 py-8">
-            <div class="grid md:grid-cols-3 gap-8 text-center md:text-left">
-                <div>
-                    <h3 class="font-bold text-white text-lg mb-3">Overland Fitness</h3>
-                    <p class="text-sm">&copy; 2025 Overland Fitness. All Rights Reserved.</p>
-                </div>
-                <div>
-                    <h3 class="font-bold text-white text-lg mb-3">Quick Links</h3>
-                    <ul class="space-y-2">
-                        <li><a href="#" onclick="showPage('home'); return false;" class="hover:text-white">Home</a></li>
-                        <li><a href="#" onclick="showPage('about'); return false;" class="hover:text-white">About Us</a></li>
-                        <li><a href="#" onclick="showPage('location'); return false;" class="hover:text-white">Location</a></li>
-                        <li><a href="#" onclick="showPage('contact'); return false;" class="hover:text-white">Contact</a></li>
-                    </ul>
-                </div>
-                <div>
-                    <h3 class="font-bold text-white text-lg mb-3">Contact Us</h3>
-                     <ul class="space-y-2">
-                        <li><a href="#" onclick="showPage('location'); return false;" class="hover:text-white">518 Oneida Ave, Rupert, ID</a></li>
-                        <li><a href="tel:208-431-9514" class="hover:text-white">(208) 431-9514</a></li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </footer>
-
-    <script src="script.js"></script>
+<main id="main">
+<section class="hero"><div class="wrap hero-grid"><div class="hero-copy">
+<p class="kicker"><svg viewBox="0 0 24 24" class="location-pin" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg>Rupert, Idaho</p>
+<h1>Your gym.<span>Open 24/7.</span></h1>
+<p>From free weights to cardio, train on your schedule in downtown Rupert.</p>
+<div class="actions"><a class="button gold" href="#memberships">Compare memberships</a><a class="plain" lang="es" href="signup/es/index.html">Cómo inscribirte</a></div>
+</div><figure class="photo main"><figcaption><svg class="frame-icon" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="5" width="26" height="22" rx="2"/><circle cx="11" cy="12" r="2"/><path d="m5 24 8-8 4 4 5-6 6 7"/></svg><span>Gym floor</span><small>Photo coming soon</small></figcaption></figure></div></section>
+<section class="section wrap" id="memberships"><div class="section-head"><h2>Memberships</h2><p class="date">New signups only · Effective January 2027</p></div>
+<div class="plans"><article class="plan"><h3>Year contract</h3><p class="price"><strong>$40</strong><span>/ month</span></p><p>12-month commitment with a <strong>$120 buyout option</strong> to end the contract early.</p></article>
+<article class="plan"><h3>Month to month</h3><p class="price"><strong>$45</strong><span>/ month</span></p><p>One month at a time, with no year-long commitment.</p></article></div>
+<p class="fee"><strong>Annual maintenance fee for both plans.</strong> An additional <strong>$30</strong> is charged each May. All listed prices include tax.</p>
+<div class="plan-links"><a class="button" href="https://overlandfitness.gymmasteronline.com/portal/signup?companyid=2">Open GymMaster signup</a><a href="signup/index.html">How to sign up online</a><a lang="es" href="signup/es/index.html">Cómo inscribirte en línea</a></div>
+</section>
+<section class="facility section" id="about"><div class="wrap"><h2>Inside the gym</h2><p>Explore the free-weight and cardio areas at our Rupert gym.</p><div class="gallery"><figure class="photo"><figcaption><svg class="frame-icon" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="5" width="26" height="22" rx="2"/><circle cx="11" cy="12" r="2"/><path d="m5 24 8-8 4 4 5-6 6 7"/></svg><span>Free-weight area</span><small>Photo coming soon</small></figcaption></figure><figure class="photo"><figcaption><svg class="frame-icon" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="5" width="26" height="22" rx="2"/><circle cx="11" cy="12" r="2"/><path d="m5 24 8-8 4 4 5-6 6 7"/></svg><span>Cardio area</span><small>Photo coming soon</small></figcaption></figure></div></div></section>
+<section class="wrap section visit" id="visit"><figure class="photo"><figcaption><svg class="frame-icon" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="5" width="26" height="22" rx="2"/><circle cx="11" cy="12" r="2"/><path d="m5 24 8-8 4 4 5-6 6 7"/></svg><span>Gym entrance</span><small>Photo coming soon</small></figcaption></figure><div id="contact"><h2>Visit the gym</h2><address>518 Oneida St.<br>Rupert, ID 83350</address>
+<dl><dt>Member access</dt><dd>24 hours a day, 7 days a week</dd><dt>Staffed hours</dt><dd>Monday, Wednesday, Friday · 10 am–5 pm<br>Tuesday, Thursday · 2:30–5 pm</dd></dl>
+<div class="actions"><a class="button" href="https://www.google.com/maps/search/?api=1&amp;query=Overland+Fitness+518+Oneida+St+Rupert+ID">Get directions</a><a class="button line" href="sms:+12084319514">Text the gym</a></div></div></section></main>
+<footer><div class="wrap footer-inner"><span class="footer-title">Overland Fitness</span><div class="footer-links"><a href="tel:+12084319514">(208) 431-9514</a><a href="mailto:help@overlandfitness.org">help@overlandfitness.org</a><a href="./signup/index.html" lang="en">English guide</a><a href="./signup/es/index.html" lang="es">Guía en español</a></div></div></footer>
 </body>
 </html>
-
