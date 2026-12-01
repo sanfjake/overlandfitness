@@ -1,0 +1,10 @@
+{
+  "name": "overland-fitness",
+  "compatibility_date": "2026-12-01",
+  "build": {
+    "command": "mkdir -p dist && cp -R index.html styles.css robots.txt sitemap.xml assets about contact heyburn paul rupert signup dist/"
+  },
+  "assets": {
+    "directory": "./dist"
+  }
+}
