@@ -167,3 +167,31 @@ footer{background:var(--deep);color:#fff;padding-block:1.4rem}
   .local-map-grid, .detail-grid { grid-template-columns: 1fr; }
   .gym-map { height: 19rem; }
 }
+
+.contact-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+.contact-page main { flex: 1; }
+.contact-methods {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+  gap: 1.5rem;
+  align-items: start;
+}
+.contact-methods section {
+  min-width: 0;
+  padding-top: 1rem;
+  border-top: 3px solid var(--forest);
+}
+.contact-methods h2 { font-size: clamp(2rem, 3.5vw, 3rem); }
+.contact-methods a {
+  display: inline-block;
+  margin-top: .45rem;
+  padding-block: .65rem;
+  color: var(--forest);
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+.contact-methods p { max-width: 38ch; }
