@@ -79,10 +79,10 @@ h3{font-size:clamp(1.85rem,3vw,2.55rem)}
 .floor-photo:hover span, .floor-photo:focus-visible span { background: var(--gold); }
 .gallery {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: clamp(.6rem, 1.15vw, 1rem);
 }
-.gallery a { aspect-ratio: 1.32; cursor: zoom-in; }
+.gallery a { aspect-ratio: 1.06; cursor: zoom-in; }
 .gallery a::after {
   content: "";
   position: absolute;
@@ -153,8 +153,10 @@ html:has(.viewer[open]) { overflow: hidden; }
 .map-copy .entrances, .detail-grid .entrances { max-width: 24rem; margin: 1.1rem 0; }
 .side .entrances { max-width: 23rem; margin: 0 0 1.3rem; }
 .side .entrances strong { font: 700 .9rem/1.25 var(--body); overflow-wrap: normal; }
-@media (max-width: 700px) {
+@media (max-width: 900px) {
   .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 700px) {
   .gallery a { aspect-ratio: .89; }
   .gallery a::after { right: .5rem; bottom: .5rem; width: 1.7rem; height: 1.7rem; }
 }
