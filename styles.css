@@ -63,7 +63,7 @@ h3{font-size:clamp(1.85rem,3vw,2.55rem)}
 .price{display:flex;align-items:baseline;gap:.4rem;margin:.65rem 0 1rem}
 .price strong{font-size:clamp(3.2rem,5vw,4.7rem);letter-spacing:-.04em}
 .price span{font-weight:600;color:var(--dim)}
-.plan>p:last-child{border-top:1px solid var(--line);padding-top:.85rem}
+.plan-terms{border-top:1px solid var(--line);padding-top:.85rem}
 .fee{background:#e7ecdf;border-left:4px solid var(--forest);padding:1rem 1.2rem;margin-top:1.1rem}
 .plan-links{display:flex;align-items:center;gap:.55rem 1.5rem;flex-wrap:wrap;font-weight:700;margin-top:1.1rem}
 .facility{background:#fff;border-block:1px solid var(--line)}
@@ -195,3 +195,51 @@ footer{background:var(--deep);color:#fff;padding-block:1.4rem}
   overflow-wrap: anywhere;
 }
 .contact-methods p { max-width: 38ch; }
+
+
+/* Membership details and bilingual guides */
+.plan-terms p + p, .fee p + p, .steps p + p, .visit-note { margin-top: .8rem; }
+.fee, .local-detail, .guide-grid, .policy-layout, .footer-links { overflow-wrap: anywhere; }
+.youth-note { margin-top: 1.25rem; }
+.youth-note a, .policy-link, .guide-tools > a, .visit-note a { font-weight: 700; }
+.policy-link { margin-top: .6rem; }
+.signup-offer { padding-block: clamp(1.4rem, 3vw, 2.75rem) 0; }
+.guide-tools { display: flex; gap: .8rem 1.5rem; flex-wrap: wrap; align-items: center; justify-content: space-between; margin-bottom: 1.8rem; }
+.guide-tools .language { margin: 0; }
+.guide-grid > *, .steps li > div, .policy-layout > * { min-width: 0; }
+.guide-grid, .policy-content section { scroll-margin-top: 1.5rem; }
+.policy-layout { display: grid; grid-template-columns: minmax(13rem, .8fr) minmax(0, 2fr); align-items: start; gap: clamp(2rem, 6vw, 6rem); }
+.policy-nav { position: sticky; top: 1.5rem; }
+.jump-links { border-top: 3px solid var(--forest); }
+.jump-links a { display: block; font-weight: 650; padding: .85rem .1rem; border-bottom: 1px solid var(--line); text-decoration: none; }
+.jump-links a:hover, .jump-links a:focus-visible { text-decoration: underline; }
+.policy-content { max-width: 73ch; }
+.policy-content h2 { font-size: clamp(2.1rem, 4vw, 3.3rem); text-transform: none; line-height: 1.05; }
+.policy-content section + section { border-top: 1px solid var(--line); margin-top: 2.2rem; padding-top: 2.2rem; }
+.policy-content p, .policy-content li { margin-top: 1rem; }
+.policy-content ol { padding-left: 1.5rem; }
+.policy-content li { padding-left: .3rem; }
+.policy-content li::marker { color: var(--rust); font-weight: 800; }
+.policy-content section:target h2 { border-left: 4px solid var(--rust); padding-left: .7rem; }
+.form-download { margin-top: 1.15rem; padding: 1.15rem 1.3rem; background: #e7ecdf; border-left: 4px solid var(--forest); }
+.form-download a { font-weight: 750; }
+.form-download p { margin-top: .45rem; }
+@media (max-width: 760px) {
+  .policy-layout { grid-template-columns: minmax(0,1fr); }
+  .guide-grid { grid-template-columns: minmax(0,1fr); }
+  .policy-nav { position: static; }
+  .policy-nav .language { margin-bottom: 1rem; }
+  .jump-links { display: flex; flex-wrap: wrap; gap: 0 1rem; padding-top: .45rem; }
+  .jump-links a { text-decoration: underline; border: 0; padding: .6rem 0; }
+  .plan-terms, .policy-content p, .guide-head h1, .plan h3 { overflow-wrap: anywhere; }
+  .guide-head h1 { font-size: clamp(2.65rem, 10.5vw, 4rem); }
+  .steps li { grid-template-columns: 2.2rem minmax(0,1fr); }
+}
+@media (max-height: 520px) { .policy-nav { position: static; } }
+@media print {
+  .header, .skip, .guide-tools, .policy-nav, .actions, .plan-links, footer { display: none; }
+  .policy-layout, .guide-grid { display: block; }
+  .guide-head, .guide-head h1 span, .guide-head p:last-child, .guide-head .kicker { color: #000; background: #fff; }
+  .policy-content h2 { break-after: avoid; }
+  .form-download, .policy-content li, .plan { break-inside: avoid; }
+}
